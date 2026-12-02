@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" role="img" aria-labelledby="t d">
+<title id="t">MCP Traceview</title><desc id="d">JSON-RPC request and response lines connect into a trace timeline.</desc>
+<defs><linearGradient id="bg" x1="0" x2="1"><stop stop-color="#111827"/><stop offset="1" stop-color="#172554"/></linearGradient><linearGradient id="line"><stop stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs>
+<rect width="1200" height="260" rx="24" fill="url(#bg)"/>
+<g opacity=".14" stroke="#94a3b8"><path d="M40 48H1160M40 96H1160M40 144H1160M40 192H1160"/></g>
+<text x="64" y="92" fill="#f8fafc" font-family="system-ui,sans-serif" font-size="42" font-weight="700">MCP Traceview</text>
+<text x="66" y="128" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="19">Pair JSON-RPC messages. Find the slow call.</text>
+<g transform="translate(650 56)" fill="none" stroke-width="4">
+<path d="M0 28H110L160 78H300" stroke="url(#line)"/><path d="M0 104H110L160 54H300" stroke="#64748b"/>
+<rect x="-10" y="15" width="20" height="26" rx="5" fill="#22d3ee" stroke="none"/><rect x="-10" y="91" width="20" height="26" rx="5" fill="#a78bfa" stroke="none"/>
+<rect x="296" y="66" width="20" height="26" rx="5" fill="#22d3ee" stroke="none"/>
+<circle cx="160" cy="78" r="8" fill="#f8fafc" stroke="none"/><circle cx="160" cy="54" r="8" fill="#a78bfa" stroke="none"/>
+<path d="M0 28H110L160 78H300" stroke-dasharray="10 12"><animate attributeName="stroke-dashoffset" from="0" to="-44" dur="2.2s" repeatCount="indefinite"/></path>
+</g></svg>
